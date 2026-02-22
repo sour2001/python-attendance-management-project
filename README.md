@@ -8,9 +8,9 @@ A modern, full-stack HRMS web application for employee management and attendance
 
 | Service  | URL |
 |----------|-----|
-| Frontend | *(deploying — link will be updated)* |
-| Backend  | *(deploying — link will be updated)* |
-| API Docs | *(deploying — link will be updated)* |
+| Frontend | https://python-attendance-management-project-1.onrender.com |
+| Backend  | https://python-attendance-management-project.onrender.com |
+| API Docs | https://python-attendance-management-project.onrender.com/docs |
 
 ## ✨ Features
 
